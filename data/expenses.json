@@ -1,0 +1,42 @@
+[
+  {
+    "amount": 45.5,
+    "category": "Food",
+    "description": "Lunch"
+  },
+  {
+    "amount": 12.0,
+    "category": "Transport",
+    "description": "Bus ticket"
+  },
+  {
+    "amount": 85.0,
+    "category": "Shopping",
+    "description": "T-shirt"
+  },
+  {
+    "amount": 25.0,
+    "category": "Food",
+    "description": "Groceries"
+  },
+  {
+    "amount": 8.5,
+    "category": "Transport",
+    "description": "Taxi"
+  },
+  {
+    "amount": 120.0,
+    "category": "Entertainment",
+    "description": "Cinema"
+  },
+  {
+    "amount": 35.0,
+    "category": "Food",
+    "description": "Dinner"
+  },
+  {
+    "amount": 60.0,
+    "category": "Shopping",
+    "description": "Shoes"
+  }
+]
